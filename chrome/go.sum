@@ -2,8 +2,8 @@ github.com/PuerkitoBio/goquery v1.14.0 h1:kfHPaR71dOh6TD4SS4g2bjN1MTYx8nUdLzb1xc
 github.com/PuerkitoBio/goquery v1.14.0/go.mod h1:XUxFiysSccNd2XFo0qKyhEzGlshiP21eN+7JgWvXWQc=
 github.com/andybalholm/cascadia v1.3.5 h1:RLjq12WJy58dN6eCIQrz0bAGZkztHWsEPFxP53Y7Ms8=
 github.com/andybalholm/cascadia v1.3.5/go.mod h1:BLRmbRjpEtNKieZOCCvYj4RqN+KRA41GBe/5O+G93kM=
-github.com/chromedp/cdproto v0.160.13 h1:Rg4JQnS4zDOkRGKeYo7sNx/U5+hkffHvlPzhjYEYXME=
-github.com/chromedp/cdproto v0.160.13/go.mod h1:h68JaIuFr9o3yiayxEYhBdvaxgYO3shDrPSYhNlyfu0=
+github.com/chromedp/cdproto v0.161.0 h1:KqjWqSGqkndQ5jZRsHTuIYoTuczP/i6gsWCD1QsQk5g=
+github.com/chromedp/cdproto v0.161.0/go.mod h1:h68JaIuFr9o3yiayxEYhBdvaxgYO3shDrPSYhNlyfu0=
 github.com/chromedp/chromedp v0.24.3 h1:smQ7CE5N8XWZoj7YqRsZ+5fl0NoEImcwOuPi5Y5VkVQ=
 github.com/chromedp/chromedp v0.24.3/go.mod h1:o9EBg6rB57R25JMXR6QMIHdik4D2hiMXM0bZae58RIk=
 github.com/dimchansky/utfbom v1.2.0 h1:ikiGYT9Wa8zleQ0xrlAWC9Ar9LNInSWRodJ5MkHB3d4=

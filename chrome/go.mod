@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/chromedp/cdproto v0.161.2
-	github.com/chromedp/chromedp v0.24.3
+	github.com/chromedp/chromedp v0.24.6
 	github.com/google/go-cmp v0.7.0
 	github.com/koizuka/scraper v0.0.64
 )

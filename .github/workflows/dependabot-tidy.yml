@@ -9,8 +9,9 @@ name: Dependabot go mod tidy
 # that the new commit triggers the regular pull_request workflows (Go CI,
 # etc.) as PR checks. Required Dependabot secrets (Settings > Secrets and
 # variables > Dependabot):
-#   TIDY_APP_CLIENT_ID   - Client ID of the GitHub App (Contents: write)
-#   TIDY_APP_PRIVATE_KEY - Private key of the GitHub App
+#   AUTOMERGE_APP_CLIENT_ID   - Client ID of the GitHub App (Contents: write)
+#   AUTOMERGE_APP_PRIVATE_KEY - Private key of the GitHub App
+# This is the same App that dependabot-auto-merge.yml uses.
 
 on:
   pull_request:
@@ -59,8 +60,8 @@ jobs:
       id: app-token
       uses: actions/create-github-app-token@v3.4.0
       with:
-        client-id: ${{ secrets.TIDY_APP_CLIENT_ID }}
-        private-key: ${{ secrets.TIDY_APP_PRIVATE_KEY }}
+        client-id: ${{ secrets.AUTOMERGE_APP_CLIENT_ID }}
+        private-key: ${{ secrets.AUTOMERGE_APP_PRIVATE_KEY }}
         permission-contents: write
 
     - name: Commit and push

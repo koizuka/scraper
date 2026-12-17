@@ -12,6 +12,12 @@ name: Dependabot auto-merge
 #                               Workflows is needed to merge github-actions
 #                               updates that touch .github/workflows/)
 #   AUTOMERGE_APP_PRIVATE_KEY - Private key of the GitHub App
+# The same App is also used by dependabot-tidy.yml.
+#
+# The job runs only when Dependabot itself triggered the event: Dependabot
+# secrets are not available to runs triggered by a human pushing to the
+# Dependabot branch, so the token step would fail there. Auto-merge has
+# already been enabled by Dependabot's own run by then.
 
 on:
   pull_request:
@@ -23,7 +29,7 @@ permissions:
 
 jobs:
   auto-merge:
-    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.actor == 'dependabot[bot]' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - id: meta

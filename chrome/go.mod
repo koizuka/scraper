@@ -3,7 +3,7 @@ module github.com/koizuka/scraper/chrome
 go 1.27
 
 require (
-	github.com/chromedp/cdproto v0.161.6
+	github.com/chromedp/cdproto v0.161.7
 	github.com/chromedp/chromedp v0.24.8
 	github.com/google/go-cmp v0.7.0
 	github.com/koizuka/scraper v0.0.64
